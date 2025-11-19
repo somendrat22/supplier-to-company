@@ -1,25 +1,24 @@
 package com.supplify.supplier_to_company.models;
 
 import jakarta.persistence.*;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
 
 import java.time.LocalDateTime;
 import java.util.List;
 import java.util.UUID;
 
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
 @Entity
 @Table(name = "company_users")
-public class CompanyUser {
-    @Id
-    @GeneratedValue(strategy = GenerationType.AUTO)
-    UUID id;
+public class CompanyUser extends User {
     @ManyToOne
     Company company;
     String fullName;
-    String email;
-    Long phoneNumber;
+    @ManyToMany
     List<Role> roles;
-    boolean isActive;
-    LocalDateTime createdAt;
-    LocalDateTime updatedAt;
 
 }

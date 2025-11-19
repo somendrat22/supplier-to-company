@@ -29,6 +29,25 @@ public class Supplier {
     @Column(unique = true)
     String contactPhone;
     String status;
+    String reviewStatus;
+    Boolean isActive;
+    String country;
+    String industryCategory;
+    String businessType;
+    Integer yearOfEstablishment;
+    Integer numberOfEmployees;
+    // Banking
+    String bankAccountNumber;
+    String ifscOrSwift;
+    String bankName;
+    String branchAddress;
+    // Additional info
+    String shippingCapabilities;
+    String paymentTerms;
+    String annualRevenueRange;
+    // Reference ID like SUP-YYYYMM-XXXX
+    @Column(unique = true)
+    String referenceId;
     LocalDateTime createdAt;
     LocalDateTime updatedAt;
 }

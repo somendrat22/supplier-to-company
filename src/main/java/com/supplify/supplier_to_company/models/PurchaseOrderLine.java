@@ -10,7 +10,8 @@ import java.util.UUID;
 
 // POL1. Petrol -> 1000
 // POL2. HydrogenFuel ->> 500
-
+@Entity
+@Table(name = "purchase_order_lines")
 public class PurchaseOrderLine {
     @Id
     @GeneratedValue(strategy = GenerationType.AUTO)
